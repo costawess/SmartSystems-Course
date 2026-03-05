@@ -1,20 +1,6 @@
 """
-Tank Level Control System (Pygame)
-----------------------------------
-Interactive simulation of a tank controlled by PID through:
-- Ultrasonic sensor (optional noise)
-- Controller (PID gains adjustable with sliders)
-- Motor driver (command -> PWM dynamics)
-- Pump (PWM -> inflow dynamics)
-- Tank level process (inflow and outflow)
-
-Main controls
--------------
-ESC             : Quit
-SPACE           : Toggle PID ON/OFF
-O               : Toggle outlet (drain hole) open/closed
-R               : Reset system
-Mouse drag      : Adjust sliders
+Tank Level Control System 
+It requires Pygame (Python)
 """
 
 from __future__ import annotations
